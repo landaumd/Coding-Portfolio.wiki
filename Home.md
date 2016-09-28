@@ -9,6 +9,6 @@ Thank you,
 Megan Landau 
 ****
   
-[![8 piece puzzle pic.jpg](https://s22.postimg.org/wd0lzjrip/8_piece_puzzle_pic.jpg)](https://postimg.org/image/o7ik1e39p/)   
+![8 piece puzzle pic.jpg](https://i.imgsafe.org/b485e83218.jpg)   
 
 The above image is of my 8-Piece Puzzle program in the Java folder.
